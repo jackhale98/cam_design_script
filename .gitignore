@@ -1,0 +1,6 @@
+cam_animation.gif
+cam_coordinates.csv
+/venv
+*.png
+*.gif
+/__pycache__
