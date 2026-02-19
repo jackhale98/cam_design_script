@@ -4,6 +4,10 @@ A Python tool for designing cam mechanisms from desired follower motion specific
 
 ![Cam Profile Example](cam_profile.png)
 
+![Motion Diagrams](motion_diagrams.png)
+
+![Cam Animation](cam_animation.gif)
+
 ## Features
 
 - **Motion-first design**: Specify desired follower motion, get the required cam profile

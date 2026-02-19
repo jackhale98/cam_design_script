@@ -3,4 +3,6 @@ cam_coordinates.csv
 *.png
 *.gif
 !cam_profile.png
+!motion_diagrams.png
+!cam_animation.gif
 /__pycache__
