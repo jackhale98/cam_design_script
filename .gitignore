@@ -1,6 +1,6 @@
-cam_animation.gif
 cam_coordinates.csv
 /venv
 *.png
 *.gif
+!cam_profile.png
 /__pycache__

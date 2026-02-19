@@ -2,7 +2,7 @@
 
 A Python tool for designing cam mechanisms from desired follower motion specifications. Define the motion you want, and the tool outputs the cam profile coordinates, motion diagrams, design validation, and animations.
 
-![Cam Animation](cam_animation.gif)
+![Cam Profile Example](cam_profile.png)
 
 ## Features
 
